@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-23T07:10:58Z",
+  "harness": {
+    "name": "v5-luna",
+    "model_api": "openai/gpt-6-luna",
+    "tree": null,
+    "files": null,
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "engineers-estimate-check": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "custom-openai-20261214-144740",
+      "trial": "engineers-estimate-check__Ka7uYgX",
+      "ended": "ok",
+      "reward": 0.543478,
+      "tree": "b292b559140daa60f601ebcce76e2642d1974d13def8508014a1a51defe418e9",
+      "files": {
+        "filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx": "29504f3a5583bdf9f933fd5d3eb2f0a50bae88cb"
+      },
+      "final_message": "68514503916af7d84192c20a9d5b8d2656c9f5ca",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "solo-luna-20261222-110046",
+      "trial": "data-hall-mep-routing__5k9V4iY",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "c7fe9813069680b2f94f986f4dcb637fea6982c1"
+      },
+      "final_message": "ace02ec4bc94fc5b123f75b685763a688e7708de",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-device-takeoff": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "solo-luna-20261222-155554",
+      "trial": "data-hall-device-takeoff__CVRjM5d",
+      "ended": "ok",
+      "reward": 0.208696,
+      "tree": null,
+      "files": {
+        "filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip": "b482c63e557841667809089f1bbf8a1ae3909f3c"
+      },
+      "final_message": "7326ba2cdecf1e5254e7048ed32c7bba02a35a31",
+      "deleted": [],
+      "skipped": [
+        {
+          "path": "trajectory.json",
+          "reason": "over 32 MiB"
+        }
+      ]
+    },
+    "roof-deck-design": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "v5-luna-20261222-193730",
+      "trial": "roof-deck-design__ybFxgUT",
+      "ended": "ok",
+      "reward": 0.266667,
+      "tree": null,
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "30c705b22e26d37b5067298c05e2b67251cd60b5"
+      },
+      "final_message": "26a9a098deba35e2924cb7d321e3984aa9583632",
+      "deleted": [],
+      "skipped": []
+    },
+    "wind-diaphragm-shear": {
+      "run": "v5-luna-20261223-011656",
+      "trial": "wind-diaphragm-shear__JKEo4Cu",
+      "ended": "ok",
+      "reward": 0.204762,
+      "tree": null,
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "00af5bd09e0273d2a8413f501d08bf5360dda468"
+      },
+      "final_message": "fc34cb13a5ce12ebae17d341adfb19c0ffaac6bc",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

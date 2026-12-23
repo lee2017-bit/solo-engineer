@@ -1,0 +1,7 @@
+Delivered `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip`, containing exactly `takeoff.csv`, `locations.csv`, `bom.csv`, `register.csv`, and `basis.md`.
+
+The takeoff totals **230 devices across 15 positive type marks**. The required-work basket is **$18,623.76**; the separate purchase rows total **$21,126.74** after the 5% spare-stock and whole-carton rules. The ZIP passed the built validator, independent pricing/carton audit, and integrity check.
+
+The basis discloses the governing decisions and unresolved risks: the **28 plan-counted CRAHs** govern over schedules showing 12 in-row units; the **27-detector** density calculation governs over E-211’s detector note, including two distinct E-233 F5 symbols; and ADD-02 governs only its clouded E-201/A1 change. The D-05/CRAH-04 coverage assumption consistently uses about **12.4 m** centre-to-centre and an assumed midpoint about **6.2 m** from each.
+
+The estimate also flags the three drawn F3 stations versus four egress doors for AHJ/design confirmation, and catalogue gaps that prevent a fully compliant buyout without resolution, including missing wet-location parts, device plates, and other listed holds.
