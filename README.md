@@ -29,18 +29,22 @@ Google LLC, Apache-2.0). `taskbridge.py` is unchanged.
 
 ## Dev artifacts
 
-All were made by earlier versions of this single-agent harness, before the last changes above (two readings, 95M stop,
-longer retries, empty turns, and the split into two files). The submitted version has not been run on the dev tasks.
-
-| Task | Model | Harness version | Local score |
+| Task | Model | Code | Local score |
 |---|---|---|---|
-| `engineers-estimate-check` | `claude-opus-5-5` | v1 | 0.543 |
-| `data-hall-device-takeoff` | `gpt-6-luna` | v1 | 0.209 |
-| `data-hall-mep-routing` | `gpt-6-luna` | v1 | 0.000 |
-| `roof-deck-design` | `gpt-6-luna` | v5 | 0.267 |
-| `wind-diaphragm-shear` | `gpt-6-luna` | v5 | 0.205 |
+| `engineers-estimate-check` | `claude-opus-5-5` | as submitted | 0.565 |
+| `heat-rejection-life-cycle-cost` | `claude-opus-5-5` | as submitted | 0.386 |
+| `mv-conveyance-study` | `claude-opus-5-5` | as submitted | 0.000 |
+| `roof-deck-design` | `gpt-6-luna` | earlier (v5) | 0.267 |
+| `data-hall-device-takeoff` | `gpt-6-luna` | earlier (v1) | 0.209 |
+| `wind-diaphragm-shear` | `gpt-6-luna` | earlier (v5) | 0.205 |
+| `data-hall-mep-routing` | `gpt-6-luna` | earlier (v1) | 0.000 |
 
-The local judge was `claude-opus-5-5`. Trajectories are left out because they quote the task documents. The other 24 dev
+"As submitted" means the same `harness.py`, `serve.py` and `taskbridge.py`; only the settings differ: `high` effort and a
+local spending limit of $7 per task ($3.92 for `mv-conveyance-study`). The limit ended the heat rejection and conveyance
+runs early, and the conveyance package holds only its templates. The earlier versions had no two-readings rule, 95M stop
+or empty-turn handling, and stopped after a few minutes of failed calls.
+
+The local judge was `claude-opus-5-5`. Trajectories are left out because they quote the task documents. The other 22 dev
 tasks have no artifacts: some need more memory and disk than our machine has, and the rest were not run with this harness.
 
 ## Run it

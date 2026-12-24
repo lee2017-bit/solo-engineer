@@ -1,30 +1,24 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-23T07:10:58Z",
+  "created": "2026-12-24T12:07:35Z",
   "harness": {
-    "name": "v5-luna",
-    "model_api": "openai/gpt-6-luna",
-    "tree": null,
-    "files": null,
-    "commit": null,
+    "name": "opus-final",
+    "model_api": "google-cloud/claude-opus-5-5",
+    "tree": "4a4766be1a20dbd321489665e4115a8b22c115099aeddc64742bfcd6d1128bfa",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "harness.py": "100644 62eabf27fd3ad2e6a58cdddaf01b30fee746432a",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 8312b3e3aec573827ad14054d6dfaba690d4617c",
+      "submission.yaml": "100644 d14438489b79874c733d4ff7838e49df8a75e0b5",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "290177075f58c507a8243ab8be696f0fc5fddba2",
     "dirty": false
   },
   "tasks": {
-    "engineers-estimate-check": {
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "run": "custom-openai-20261214-144740",
-      "trial": "engineers-estimate-check__Ka7uYgX",
-      "ended": "ok",
-      "reward": 0.543478,
-      "tree": "b292b559140daa60f601ebcce76e2642d1974d13def8508014a1a51defe418e9",
-      "files": {
-        "filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx": "29504f3a5583bdf9f933fd5d3eb2f0a50bae88cb"
-      },
-      "final_message": "68514503916af7d84192c20a9d5b8d2656c9f5ca",
-      "deleted": [],
-      "skipped": []
-    },
     "data-hall-mep-routing": {
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "solo-luna-20261222-110046",
@@ -73,16 +67,58 @@
       "skipped": []
     },
     "wind-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "v5-luna-20261223-011656",
       "trial": "wind-diaphragm-shear__JKEo4Cu",
       "ended": "ok",
       "reward": 0.204762,
       "tree": null,
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "00af5bd09e0273d2a8413f501d08bf5360dda468"
       },
       "final_message": "fc34cb13a5ce12ebae17d341adfb19c0ffaac6bc",
+      "deleted": [],
+      "skipped": []
+    },
+    "engineers-estimate-check": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "final-opus-20261224-193534",
+      "trial": "engineers-estimate-check__GGtXMry",
+      "ended": "ok",
+      "reward": 0.565217,
+      "tree": "24450948e96906515f2f90a99d6c18dfd74e12c8f7dea356b94e966d122133bd",
+      "files": {
+        "filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx": "8b6884419a6824d7e19aac6f52ec2aecff4a60ea"
+      },
+      "final_message": "2509b3d21fbc59168a55fbcc805559b2a1c09a4c",
+      "deleted": [],
+      "skipped": []
+    },
+    "heat-rejection-life-cycle-cost": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "opus-final-20261224-200121",
+      "trial": "heat-rejection-life-cycle-cost__L7Jjx9Z",
+      "ended": "ok",
+      "reward": 0.385714,
+      "tree": "6228e365c713ec50fb1791d8a3b0b1fe244780237ac946e78b343f41cf546904",
+      "files": {
+        "filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip": "491ceca4ab83c90099e7babccbee88e6ffe28600"
+      },
+      "final_message": "7777e9e587b2b0c8109dd3ba868f9221c0ea1ae9",
+      "deleted": [],
+      "skipped": []
+    },
+    "mv-conveyance-study": {
+      "run": "opus-final-20261224-203318",
+      "trial": "mv-conveyance-study__Rh2uPna",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "4a4766be1a20dbd321489665e4115a8b22c115099aeddc64742bfcd6d1128bfa",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip": "c1ae31608d3f663b27d200f5dc4baee687bf5dea"
+      },
+      "final_message": "aed006a823011a8fef1da1abb9f8165e36b1a791",
       "deleted": [],
       "skipped": []
     }
